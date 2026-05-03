@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Retrô</title>
+    <style>
+        /* Estilo Geral e Cores */
+        :root {
+            --azul-retro: #3b5998; /* Azul clássico */
+            --azul-claro: #8b9dc3;
+            --fundo: #f0f2f5;
+            --branco: #ffffff;
+        }
+
+        body {
+            font-family: "Courier New", Courier, monospace; /* Fonte com toque retrô */
+            background-color: var(--fundo);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Header Fixa */
+        header {
+            background-color: var(--azul-retro);
+            color: var(--branco);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 4px solid var(--azul-claro);
+            box-shadow: 0 4px 2px -2px gray;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Container Principal */
+        .feed {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        /* Post Card */
+        .post {
+            background-color: var(--branco);
+            border: 3px solid var(--azul-retro);
+            margin-bottom: 30px;
+            box-shadow: 8px 8px 0px var(--azul-claro); /* Sombra estilo Win95 */
+        }
+
+        .post-header {
+            padding: 10px;
+            font-weight: bold;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 30px;
+            height: 30px;
+            background-color: var(--azul-claro);
+            border-radius: 50%;
+            margin-right: 10px;
+            border: 1px solid var(--azul-retro);
+        }
+
+        .post-image {
+            width: 100%;
+            height: 300px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #777;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .post-content {
+            padding: 15px;
+        }
+
+        .post-actions {
+            margin-bottom: 10px;
+        }
+
+        button {
+            background-color: var(--azul-retro);
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: var(--azul-claro);
+        }
+
+        /* Navbar Inferior (Mobile Friendly) */
+        nav {
+            background-color: var(--azul-retro);
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            border-top: 4px solid var(--azul-claro);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Ajuste para telas pequenas */
+        @media (max-width: 600px) {
+            .feed {
+                margin: 10px auto 70px auto; /* Espaço para a nav de baixo */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>INSTAGRAM_RETRO</h1>
+    </header>
+
+    <main class="feed">
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <span>usuario_vintage_01</span>
+            </div>
+            <div class="post-image">
+                [IMAGEM_PIXEL_ART]
+            </div>
+            <div class="post-content">
+                <div class="post-actions">
+                    <button>CURTIR</button>
+                    <button>COMENTAR</button>
+                </div>
+                <p><strong>usuario_vintage_01:</strong> Olhem esse pôr do sol em 8-bits! #retro #web1.0</p>
+            </div>
+        </article>
+
+        <article class="post">
+            <div class="post-header">
+                <div class="avatar"></div>
+                <span>dev_nostalgico</span>
+            </div>
+            <div class="post-image">
+                [FOTO_ANTIGA]
+            </div>
+            <div class="post-content">
+                <div class="post-actions">
+                    <button>CURTIR</button>
+                    <button>COMENTAR</button>
+                </div>
+                <p><strong>dev_nostalgico:</strong> Programando em HTML puro hoje. Que vibe!</p>
+            </div>
+        </article>
+    </main>
+
+    <nav>
+        <a href="#">INÍCIO</a>
+        <a href="#">BUSCA</a>
+        <a href="#">PERFIL</a>
+    </nav>
+
+</body>
+</html>
